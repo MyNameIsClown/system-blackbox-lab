@@ -1,0 +1,5 @@
+[user]
+    name = Carlos Dev
+    email = carlos.dev@blackbox-corp.local
+[core]
+    editor = nano

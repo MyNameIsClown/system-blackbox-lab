@@ -1,0 +1,7 @@
+Asunto: Factura pendiente de pago - URGENTE
+
+Estimado cliente, tiene una factura pendiente de 349,90 EUR.
+Descargue el adjunto y confirme sus datos bancarios para evitar recargos:
+hxxp://factura-electronica-urgente.net/pago
+
+(Este archivo es un ejemplo de ingenieria social / phishing para el laboratorio)

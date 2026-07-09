@@ -1,0 +1,3 @@
+recordatorio: cambiar la contrasena del wifi de la oficina
+contrasena wifi actual: Fact2024!Temporal
+FLAG{contrasenas_en_texto_plano}

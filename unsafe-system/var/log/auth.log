@@ -1,0 +1,65 @@
+Jun 14 08:00:11 blackbox-srv01 sshd[100]: Accepted password for carlos.dev from 10.0.0.21 port 40000 ssh2
+Jun 14 08:03:11 blackbox-srv01 sshd[101]: Accepted password for carlos.dev from 10.0.0.21 port 40001 ssh2
+Jun 14 08:06:11 blackbox-srv01 sshd[102]: Accepted password for carlos.dev from 10.0.0.12 port 40002 ssh2
+Jun 14 08:09:11 blackbox-srv01 sshd[103]: Accepted password for ana.torres from 10.0.0.12 port 40003 ssh2
+Jun 14 08:12:11 blackbox-srv01 sshd[104]: Accepted password for ana.torres from 10.0.0.15 port 40004 ssh2
+Jun 14 08:15:11 blackbox-srv01 sshd[105]: Accepted password for ana.torres from 10.0.0.15 port 40005 ssh2
+Jun 14 08:18:11 blackbox-srv01 sshd[106]: Accepted password for ana.torres from 10.0.0.21 port 40006 ssh2
+Jun 14 08:21:11 blackbox-srv01 sshd[107]: Accepted password for carlos.dev from 10.0.0.12 port 40007 ssh2
+Jun 14 08:24:11 blackbox-srv01 sshd[108]: Accepted password for carlos.dev from 10.0.0.12 port 40008 ssh2
+Jun 14 08:27:11 blackbox-srv01 sshd[109]: Accepted password for carlos.dev from 10.0.0.12 port 40009 ssh2
+Jun 14 08:30:11 blackbox-srv01 sshd[1010]: Accepted password for ana.torres from 10.0.0.21 port 40010 ssh2
+Jun 14 08:33:11 blackbox-srv01 sshd[1011]: Accepted password for carlos.dev from 10.0.0.12 port 40011 ssh2
+Jun 14 08:36:11 blackbox-srv01 sshd[1012]: Accepted password for carlos.dev from 10.0.0.21 port 40012 ssh2
+Jun 14 08:39:11 blackbox-srv01 sshd[1013]: Accepted password for ana.torres from 10.0.0.15 port 40013 ssh2
+Jun 14 08:42:11 blackbox-srv01 sshd[1014]: Accepted password for carlos.dev from 10.0.0.12 port 40014 ssh2
+Jun 14 08:45:11 blackbox-srv01 sshd[1015]: Accepted password for carlos.dev from 10.0.0.15 port 40015 ssh2
+Jun 14 08:48:11 blackbox-srv01 sshd[1016]: Accepted password for carlos.dev from 10.0.0.15 port 40016 ssh2
+Jun 14 08:51:11 blackbox-srv01 sshd[1017]: Accepted password for ana.torres from 10.0.0.15 port 40017 ssh2
+Jun 14 08:54:11 blackbox-srv01 sshd[1018]: Accepted password for ana.torres from 10.0.0.21 port 40018 ssh2
+Jun 14 08:57:11 blackbox-srv01 sshd[1019]: Accepted password for ana.torres from 10.0.0.12 port 40019 ssh2
+Jun 15 03:00:00 blackbox-srv01 sshd[200]: Failed password for invalid user admin from 203.0.113.77 port 50000 ssh2
+Jun 15 03:01:02 blackbox-srv01 sshd[201]: Failed password for invalid user admin from 203.0.113.77 port 50001 ssh2
+Jun 15 03:02:04 blackbox-srv01 sshd[202]: Failed password for invalid user admin from 203.0.113.77 port 50002 ssh2
+Jun 15 03:03:06 blackbox-srv01 sshd[203]: Failed password for invalid user admin from 203.0.113.77 port 50003 ssh2
+Jun 15 03:04:08 blackbox-srv01 sshd[204]: Failed password for invalid user admin from 203.0.113.77 port 50004 ssh2
+Jun 15 03:05:10 blackbox-srv01 sshd[205]: Failed password for invalid user admin from 203.0.113.77 port 50005 ssh2
+Jun 15 03:06:12 blackbox-srv01 sshd[206]: Failed password for invalid user admin from 203.0.113.77 port 50006 ssh2
+Jun 15 03:07:14 blackbox-srv01 sshd[207]: Failed password for invalid user admin from 203.0.113.77 port 50007 ssh2
+Jun 15 03:08:16 blackbox-srv01 sshd[208]: Failed password for invalid user admin from 203.0.113.77 port 50008 ssh2
+Jun 15 03:09:18 blackbox-srv01 sshd[209]: Failed password for invalid user admin from 203.0.113.77 port 50009 ssh2
+Jun 15 03:10:20 blackbox-srv01 sshd[2010]: Failed password for invalid user admin from 203.0.113.77 port 50010 ssh2
+Jun 15 03:11:22 blackbox-srv01 sshd[2011]: Failed password for invalid user admin from 203.0.113.77 port 50011 ssh2
+Jun 15 03:12:24 blackbox-srv01 sshd[2012]: Failed password for invalid user admin from 203.0.113.77 port 50012 ssh2
+Jun 15 03:13:26 blackbox-srv01 sshd[2013]: Failed password for invalid user admin from 203.0.113.77 port 50013 ssh2
+Jun 15 03:14:28 blackbox-srv01 sshd[2014]: Failed password for invalid user admin from 203.0.113.77 port 50014 ssh2
+Jun 15 03:15:30 blackbox-srv01 sshd[2015]: Failed password for invalid user admin from 203.0.113.77 port 50015 ssh2
+Jun 15 03:16:32 blackbox-srv01 sshd[2016]: Failed password for invalid user admin from 203.0.113.77 port 50016 ssh2
+Jun 15 03:17:34 blackbox-srv01 sshd[2017]: Failed password for invalid user admin from 203.0.113.77 port 50017 ssh2
+Jun 15 03:18:36 blackbox-srv01 sshd[2018]: Failed password for invalid user admin from 203.0.113.77 port 50018 ssh2
+Jun 15 03:19:38 blackbox-srv01 sshd[2019]: Failed password for invalid user admin from 203.0.113.77 port 50019 ssh2
+Jun 15 03:20:40 blackbox-srv01 sshd[2020]: Failed password for invalid user admin from 203.0.113.77 port 50020 ssh2
+Jun 15 03:21:42 blackbox-srv01 sshd[2021]: Failed password for invalid user admin from 203.0.113.77 port 50021 ssh2
+Jun 15 03:22:44 blackbox-srv01 sshd[2022]: Failed password for invalid user admin from 203.0.113.77 port 50022 ssh2
+Jun 15 03:23:46 blackbox-srv01 sshd[2023]: Failed password for invalid user admin from 203.0.113.77 port 50023 ssh2
+Jun 15 03:24:48 blackbox-srv01 sshd[2024]: Failed password for invalid user admin from 203.0.113.77 port 50024 ssh2
+Jun 15 03:25:50 blackbox-srv01 sshd[2025]: Failed password for invalid user admin from 203.0.113.77 port 50025 ssh2
+Jun 15 03:26:52 blackbox-srv01 sshd[2026]: Failed password for invalid user admin from 203.0.113.77 port 50026 ssh2
+Jun 15 03:27:54 blackbox-srv01 sshd[2027]: Failed password for invalid user admin from 203.0.113.77 port 50027 ssh2
+Jun 15 03:28:56 blackbox-srv01 sshd[2028]: Failed password for invalid user admin from 203.0.113.77 port 50028 ssh2
+Jun 15 03:29:58 blackbox-srv01 sshd[2029]: Failed password for invalid user admin from 203.0.113.77 port 50029 ssh2
+Jun 15 03:30:00 blackbox-srv01 sshd[2030]: Failed password for invalid user admin from 203.0.113.77 port 50030 ssh2
+Jun 15 03:31:02 blackbox-srv01 sshd[2031]: Failed password for invalid user admin from 203.0.113.77 port 50031 ssh2
+Jun 15 03:32:04 blackbox-srv01 sshd[2032]: Failed password for invalid user admin from 203.0.113.77 port 50032 ssh2
+Jun 15 03:33:06 blackbox-srv01 sshd[2033]: Failed password for invalid user admin from 203.0.113.77 port 50033 ssh2
+Jun 15 03:34:08 blackbox-srv01 sshd[2034]: Failed password for invalid user admin from 203.0.113.77 port 50034 ssh2
+Jun 15 03:35:10 blackbox-srv01 sshd[2035]: Failed password for invalid user admin from 203.0.113.77 port 50035 ssh2
+Jun 15 03:36:12 blackbox-srv01 sshd[2036]: Failed password for invalid user admin from 203.0.113.77 port 50036 ssh2
+Jun 15 03:37:14 blackbox-srv01 sshd[2037]: Failed password for invalid user admin from 203.0.113.77 port 50037 ssh2
+Jun 15 03:38:16 blackbox-srv01 sshd[2038]: Failed password for invalid user admin from 203.0.113.77 port 50038 ssh2
+Jun 15 03:39:18 blackbox-srv01 sshd[2039]: Failed password for invalid user admin from 203.0.113.77 port 50039 ssh2
+Jun 15 03:58:02 blackbox-srv01 sshd[2099]: Failed password for root from 203.0.113.77 port 51099 ssh2
+Jun 15 03:59:47 blackbox-srv01 sshd[2101]: Accepted password for root from 203.0.113.77 port 51102 ssh2
+Jun 15 03:59:47 blackbox-srv01 sshd[2101]: pam_unix(sshd:session): session opened for user root by (uid=0)
+# NOTA_INTERNA: FLAG{fuerza_bruta_detectada}
+Jun 15 04:02:10 blackbox-srv01 sshd[2101]: session closed for user root

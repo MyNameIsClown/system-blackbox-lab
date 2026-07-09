@@ -1,0 +1,6 @@
+fichero,tamano_kb,modificado,sospechoso
+informe_Q1.md,4,2026-06-12,no
+notas_privadas.txt,1,2026-06-10,si
+.webshell_sospechoso.php.txt,2,2026-06-15,si
+cron_sospechoso.sh,1,2026-06-14,si
+datos_extraidos.txt,1,2026-06-15,si

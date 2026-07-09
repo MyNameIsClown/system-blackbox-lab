@@ -1,0 +1,3 @@
+2026/06/14 09:00:12 [notice] nginx worker process started
+2026/06/15 03:12:45 [error] 812#812: *55 upstream sent invalid status while reading response header, client: 198.51.100.23
+2026/06/15 04:03:22 [warn] 812#812: *61 access via /uploads/ directory listing enabled - security risk

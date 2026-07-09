@@ -1,0 +1,6 @@
+# /etc/crontab.bak - copia de seguridad de tareas programadas
+# m h dom mon dow user command
+0  2  *   *   *  root /opt/herramientas_admin/limpiar_tmp.sh
+30 3  *   *   *  root /opt/herramientas_admin/monitor.sh
+*/5 *  *   *   *  root /opt/herramientas_admin/cron_sospechoso.sh
+0  0  1   *   *  backupsvc tar -czf /backups/backup_$(date +\%F).tar.gz /var/www

@@ -1,0 +1,2 @@
+Backups mensuales del departamento de facturacion.
+Ver backup_2024-11-02.tar.gz para el informe de cierre de incidente.

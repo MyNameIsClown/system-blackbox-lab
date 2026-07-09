@@ -1,0 +1,4 @@
+Imagen de disco adquirida el 15/06/2026 a las 06:00
+Origen: USB encontrado en el puesto de Ana Torres
+Hash SHA256: a1b2c3d4e5f60000000000000000000000000000000000000000000000000
+Herramienta usada: dd (simulado para el laboratorio)

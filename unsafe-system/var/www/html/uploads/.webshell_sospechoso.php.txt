@@ -1,0 +1,13 @@
+<!--
+ADVERTENCIA (contenido de laboratorio, NO es código funcional):
+Este fichero representa lo que un atacante subió a /uploads/ para mantener
+acceso persistente al servidor tras explotar el formulario de subida de
+imagenes que no validaba la extensión.
+
+Indicadores de compromiso (IOC) encontrados aqui:
+- Subido desde la IP: 203.0.113.77
+- Nombre disfrazado como ".webshell" y extension doble ".php.txt"
+- Se accedio a el pasando parametros como ?cmd=whoami (ver access.log)
+
+FLAG{persistencia_backdoor}
+-->
